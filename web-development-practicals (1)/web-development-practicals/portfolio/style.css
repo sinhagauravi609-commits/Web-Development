@@ -1,0 +1,9 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Segoe UI", sans-serif; background: #f5f7fb; color: #222; }
+nav { position: sticky; top: 0; background: #14324a; padding: 12px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 0 10px; display: inline-block; }
+nav a:hover { color: #ffcc4d; }
+section { max-width: 700px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; scroll-margin-top: 60px; }
+#home { text-align: center; }
+#home img { width: 160px; border-radius: 50%; }
+button { background: #14324a; color: white; border: 0; padding: 10px 18px; border-radius: 6px; cursor: pointer; }
